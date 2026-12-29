@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orthodoxia — Biblioteca Universală a Ortodoxiei</title>
+  <meta name="description" content="Biblioteca Universală a Ortodoxiei — Noul și Vechiul Testament, Canoane, Faptele Apostolilor. Robot cititor inclus." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">
+        <div class="logo-icon">✝</div>
+        <div>
+          <h1>Orthodoxia</h1>
+          <p class="tagline">Biblioteca Universală</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-view="home">
+          <span class="icon">⌂</span> Acasă
+        </button>
+        <button class="nav-item" data-view="old">
+          <span class="icon">📜</span> Vechiul Testament
+        </button>
+        <button class="nav-item" data-view="new">
+          <span class="icon">✝</span> Noul Testament
+        </button>
+        <button class="nav-item" data-view="canons">
+          <span class="icon">⚖️</span> Canoane
+        </button>
+        <button class="nav-item" data-view="about">
+          <span class="icon">ⓘ</span> Despre
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p>Fondatori</p>
+        <p class="founders">Flavius Nicolae Signea<br>Elon Musk · Grok</p>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Caută carte, capitol sau verset..." />
+        </div>
+        <div class="tts-global">
+          <button id="stopAllBtn" class="btn-icon" title="Oprește citirea">■</button>
+        </div>
+      </header>
+
+      <div class="content" id="content">
+        <!-- Dynamic content -->
+      </div>
+    </main>
+  </div>
+
+  <!-- TTS floating bar -->
+  <div class="tts-bar" id="ttsBar">
+    <div class="tts-info">
+      <span id="ttsTitle">—</span>
+    </div>
+    <div class="tts-controls">
+      <button id="ttsPlay" class="btn-tts">▶ Citește</button>
+      <button id="ttsPause" class="btn-tts secondary">⏸ Pauză</button>
+      <button id="ttsStop" class="btn-tts secondary">■ Stop</button>
+      <select id="ttsRate">
+        <option value="0.8">0.8x</option>
+        <option value="0.95" selected>0.95x</option>
+        <option value="1.0">1.0x</option>
+        <option value="1.2">1.2x</option>
+      </select>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/tts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
